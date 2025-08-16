@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Joba's Profile Card</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f0f8ff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .card {
+      background-color: white;
+      border: 2px solid #007BFF;
+      border-radius: 10px;
+      width: 300px;
+      padding: 20px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    .card h2 {
+      color: #007BFF;
+      text-align: center;
+    }
+
+    .info {
+      margin-top: 15px;
+      font-size: 16px;
+    }
+
+    .info span {
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card" id="profileCard">
+    <h2>Profile Card</h2>
+    <div class="info" id="name"></div>
+    <div class="info" id="age"></div>
+    <div class="info" id="color"></div>
+    <div class="info" id="hobby"></div>
+  </div>
+
+  <script>
+
+    const profile = {
+      name: "Joba",
+      age: 12,
+      color: "Blue",
+      hobby: "Playing games"
+    };
+
+   
+    document.getElementById("name").innerHTML = "<span>Name:</span> " + profile.name;
+    document.getElementById("age").innerHTML = "<span>Age:</span> " + profile.age;
+    document.getElementById("color").innerHTML = "<span>Favorite Color:</span> " + profile.color;
+    document.getElementById("hobby").innerHTML = "<span>Hobby:</span> " + profile.hobby;
+  </script>
+
+</body>
+</html>
